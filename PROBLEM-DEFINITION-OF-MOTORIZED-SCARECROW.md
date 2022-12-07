@@ -2,10 +2,10 @@
 |-----|-------------|------|----------|---------|-----------|
  1    |What should be the height of the Scarecrow|6 Feet|       |     | √            
  2    |Which material should be used|            Steel  |       |      |√ 
- 3    |What should be the budget| 6000| √
- 4    |How many solar plane are needed| 2 solar plane|    √
- 5    |What should be the weight of scarecrow| 10kg|    √
- 6    |How much time to deliver product| 2 months|      √
+ 3    |What should be the budget| 6000|      |    |  /
+ 4    |How many solar plane are needed| 2 solar plane|    |   | /
+ 5    |What should be the weight of scarecrow| 10kg|    |    | /
+ 6    |How much time to deliver product| 2 months|      |  | /
  7    |Any sensor system and sound system is required| yes|   √
  8    |How much range should scarecrow need to be cover| 1km|    |    √
  9    |Should scarecrow be automatic or semiautomatic|  automatic|      |  √
