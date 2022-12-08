@@ -11,7 +11,12 @@
  9    |Should scarecrow be automatic or semiautomatic|  automatic|      |  √
  10   |Should scarecrow need to be protable|yes|       |  √ 
  11   |Do the scarecrow need automatic hand or arm| yes|  / 
- 12   |how many scarecrow model are requried for one acre| 1 model per acre|  |   | /
+ 12   |how many scarecrow model are requried for one acre| 1 model per acre|  |   |      |       |  √
  13   |Do scarecrow need any type bluetooth or wifi connection| /
  14   |Which type of battery is requried for the scarecrow| AC BATTERY| |  | /
  15   |Does the scarecrow requried GPS connection|  |  \
+
+
+
+
+We need the 
