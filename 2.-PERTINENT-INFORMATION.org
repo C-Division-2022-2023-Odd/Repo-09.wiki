@@ -1,5 +1,3 @@
-|SL.NO|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|WORKING|INFORMATION|GATHERED BY||
-      Arduino UNO          
-      |Motor, Motor Driver| 
-      |PIR Sensor, Buzzer|
-      |Battery, Connecting Wires|
+|SL.NO|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|WORKING|INFORMATION|GATHERED BY| 
+|    1|Arduino UNO,Motor,Motor Driver,PIR Sensor, Buzzer,Battery, Connecting Wires|         
+       
